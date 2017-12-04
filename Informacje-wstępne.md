@@ -1,2 +1,3 @@
 * Frontend i backend jest w jednym projekcie a dzięki temu że na start używa in-memory db wszystko uruchomicie przyciskiem play w Intellij
 * Uruchomienie frontu ng serve --proxy-config proxy-conf.json (w katalogu frontend) a wcześniej npm install żeby zaciągnąc biblioteki(a właśnie wcześniej trzeba mieć noda zainstalowanego). To co się pokaże w przeglądarce po uruchomieniu samym springiem to już ze statycznie zbudowanych js. Powyzsza komenda zbuduje ts zapewni autoodświeżanie i uruchomi letki serwer pod 4200 pod front. Proxy jest na przerzucanie danych z portu frontendoego na ten port springowy 4200->8080
+* Jeżeli chcesz się pobawić swaggerem to po odpaleniu projektu wejdź na http://localhost:8080/swagger-ui.html
